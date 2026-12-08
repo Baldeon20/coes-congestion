@@ -1,0 +1,130 @@
+/// Costos marginales por barra y mes (S/./MWh).
+table cmg_mes_barra
+	lineageTag: c39295b1-e3ca-54ed-9e7a-a017eab54c4e
+
+	/// Año y mes.
+	column anio_mes
+		dataType: string
+		isHidden
+		lineageTag: 01da1fe9-501e-53ca-9a61-e88fb8179c88
+		summarizeBy: none
+		sourceColumn: anio_mes
+
+	/// Primer día del mes; clave hacia dim_fecha.
+	column fecha_mes
+		dataType: dateTime
+		isHidden
+		formatString: mmm yyyy
+		lineageTag: 029c4ce5-c4c0-5669-b649-a6e98ac692e6
+		summarizeBy: none
+		sourceColumn: fecha_mes
+
+	/// Barra de transferencia; clave hacia dim_barra.
+	column barra
+		dataType: string
+		isHidden
+		lineageTag: 8104fad3-aee1-5412-93ed-c8ef8a75b0c0
+		summarizeBy: none
+		sourceColumn: barra
+
+	/// Costo marginal promedio del mes.
+	column cmg_prom
+		dataType: double
+		isHidden
+		formatString: #,0.0
+		lineageTag: 3809be0e-282d-501d-bfe6-ca407e076be1
+		summarizeBy: none
+		sourceColumn: cmg_prom
+
+	/// Componente de energía promedio.
+	column ener_prom
+		dataType: double
+		isHidden
+		formatString: #,0.0
+		lineageTag: 965ea736-afc9-5b7f-9c80-4a5eadec501d
+		summarizeBy: none
+		sourceColumn: ener_prom
+
+	/// Componente de congestión promedio (negativo = energía atrapada; positivo = zona que paga más).
+	column cong_prom
+		dataType: double
+		isHidden
+		formatString: #,0.0
+		lineageTag: 421c708d-5970-5830-adaa-f7166f371f65
+		summarizeBy: none
+		sourceColumn: cong_prom
+
+	/// Promedio del valor absoluto de la congestión.
+	column cong_abs_prom
+		dataType: double
+		isHidden
+		formatString: #,0.0
+		lineageTag: 52581b42-ed9d-5677-9d15-e257912e30a5
+		summarizeBy: none
+		sourceColumn: cong_abs_prom
+
+	/// % de intervalos con congestión en la barra.
+	column pct_int_cong
+		dataType: double
+		isHidden
+		formatString: 0.0
+		lineageTag: 8aef784f-9338-58e0-a185-92366f2b8819
+		summarizeBy: none
+		sourceColumn: pct_int_cong
+
+	/// Horas con congestión en la barra.
+	column horas_congestion
+		dataType: double
+		isHidden
+		formatString: #,0
+		lineageTag: f6da4206-1959-5c57-9216-fd9aa3a75846
+		summarizeBy: none
+		sourceColumn: horas_congestion
+
+	/// Mínimo del mes.
+	column cmg_min
+		dataType: double
+		isHidden
+		formatString: #,0.0
+		lineageTag: 77c88d9a-d458-5ab1-ab4e-49e6eb4bfef9
+		summarizeBy: none
+		sourceColumn: cmg_min
+
+	/// Percentil 95 del mes.
+	column cmg_p95
+		dataType: double
+		isHidden
+		formatString: #,0.0
+		lineageTag: f30d395e-c8e9-5948-8588-b4982d34aedd
+		summarizeBy: none
+		sourceColumn: cmg_p95
+
+	/// Máximo del mes.
+	column cmg_max
+		dataType: double
+		isHidden
+		formatString: #,0.0
+		lineageTag: 2544207a-e8c6-5e08-aa6e-0ce614cd85f9
+		summarizeBy: none
+		sourceColumn: cmg_max
+
+	/// Intervalos con dato.
+	column n
+		dataType: int64
+		isHidden
+		formatString: #,0
+		lineageTag: 5e452648-275e-5a69-9237-1a6ce43c7eeb
+		summarizeBy: none
+		sourceColumn: n
+
+	partition cmg_mes_barra = m
+		mode: import
+		source =
+				let
+				    Origen = Csv.Document(File.Contents(RutaDatos & "pbi_cmg_mes_barra.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Encabezados = Table.PromoteHeaders(Origen, [PromoteAllScalars = true]),
+				    Columnas = Table.SelectColumns(Encabezados, {"anio_mes", "fecha_mes", "barra", "cmg_prom", "ener_prom", "cong_prom", "cong_abs_prom", "pct_int_cong", "horas_congestion", "cmg_min", "cmg_p95", "cmg_max", "n"}),
+				    VaciosANulo = Table.ReplaceValue(Columnas, "", null, Replacer.ReplaceValue, {"fecha_mes", "cmg_prom", "ener_prom", "cong_prom", "cong_abs_prom", "pct_int_cong", "horas_congestion", "cmg_min", "cmg_p95", "cmg_max", "n"}),
+				    Tipos = Table.TransformColumnTypes(VaciosANulo, {{"anio_mes", type text}, {"fecha_mes", type datetime}, {"barra", type text}, {"cmg_prom", type number}, {"ener_prom", type number}, {"cong_prom", type number}, {"cong_abs_prom", type number}, {"pct_int_cong", type number}, {"horas_congestion", type number}, {"cmg_min", type number}, {"cmg_p95", type number}, {"cmg_max", type number}, {"n", Int64.Type}}, "en-US")
+				in
+				    Tipos

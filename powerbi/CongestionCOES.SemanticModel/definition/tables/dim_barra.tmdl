@@ -1,0 +1,54 @@
+/// Barras de transferencia del SEIN.
+table dim_barra
+	lineageTag: 740de1c4-05a9-54e8-abcf-590e3b933f38
+
+	/// Barra (nombre COES y tensión).
+	column barra
+		dataType: string
+		lineageTag: 54b1fd2a-df73-565c-a231-364f24e97888
+		summarizeBy: none
+		sourceColumn: barra
+
+	/// Tensión de la barra (kV).
+	column tension_kv
+		dataType: double
+		formatString: #,0
+		lineageTag: cb7571c6-16c1-5809-ad7e-4c18ba4f6ba8
+		summarizeBy: none
+		sourceColumn: tension_kv
+
+	/// Meses con dato.
+	column meses_con_dato
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 0e3f866d-1612-59e8-8eee-897873793458
+		summarizeBy: none
+		sourceColumn: meses_con_dato
+
+	/// Corredor (solo barras clave).
+	column corredor
+		dataType: string
+		lineageTag: 8aefd237-b025-5a4c-953e-3ab392e54c17
+		summarizeBy: none
+		sourceColumn: corredor
+
+	/// Barra clave para la historia.
+	column es_clave
+		dataType: boolean
+		isHidden
+		lineageTag: 38d96228-d7e6-52a6-bcd3-c6a7afa04b16
+		summarizeBy: none
+		sourceColumn: es_clave
+
+	partition dim_barra = m
+		mode: import
+		source =
+				let
+				    Origen = Csv.Document(File.Contents(RutaDatos & "pbi_dim_barra.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Encabezados = Table.PromoteHeaders(Origen, [PromoteAllScalars = true]),
+				    Columnas = Table.SelectColumns(Encabezados, {"barra", "tension_kv", "meses_con_dato", "corredor", "es_clave"}),
+				    VaciosANulo = Table.ReplaceValue(Columnas, "", null, Replacer.ReplaceValue, {"tension_kv", "meses_con_dato", "es_clave"}),
+				    Tipos = Table.TransformColumnTypes(VaciosANulo, {{"barra", type text}, {"tension_kv", type number}, {"meses_con_dato", Int64.Type}, {"corredor", type text}, {"es_clave", type logical}}, "en-US")
+				in
+				    Tipos

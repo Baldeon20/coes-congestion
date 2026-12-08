@@ -1,0 +1,71 @@
+/// Obras de transmisión integradas, centrales nuevas y fechas planificadas de obras clave.
+table obras
+	lineageTag: 4774cd1a-71a5-5bd2-af7a-1b14e5934340
+
+	/// Fecha del hito.
+	column fecha
+		dataType: dateTime
+		formatString: dd/mm/yyyy
+		lineageTag: 7e85846a-76e7-5ca3-9d56-fdf66da8a694
+		summarizeBy: none
+		sourceColumn: fecha
+
+	/// Transmisión integrada, Central nueva (tipo), Obra planificada u Obra con retraso.
+	column tipo
+		dataType: string
+		lineageTag: f70a479f-f994-5971-bdf4-7bef6922b929
+		summarizeBy: none
+		sourceColumn: tipo
+
+	/// Proyecto o central.
+	column nombre
+		dataType: string
+		lineageTag: 0aab3504-ee22-527d-8f26-987f55aa9d14
+		summarizeBy: none
+		sourceColumn: nombre
+
+	/// Empresa.
+	column empresa
+		dataType: string
+		lineageTag: 20463d75-243b-56a6-9c3f-84f8e1fd8984
+		summarizeBy: none
+		sourceColumn: empresa
+
+	/// Tensión máxima del proyecto.
+	column tension_kv
+		dataType: double
+		isHidden
+		formatString: #,0
+		lineageTag: 2524199c-4f3a-580c-a329-a79bcfad260a
+		summarizeBy: none
+		sourceColumn: tension_kv
+
+	/// Potencia efectiva (centrales).
+	column potencia_mw
+		dataType: double
+		isHidden
+		formatString: #,0.0
+		lineageTag: 92a6ddfc-f03c-59bd-9f8e-55a91bbe4474
+		summarizeBy: none
+		sourceColumn: potencia_mw
+
+	/// Mes del hito; clave hacia dim_fecha.
+	column fecha_mes
+		dataType: dateTime
+		isHidden
+		formatString: mmm yyyy
+		lineageTag: 59fe5cc6-23aa-5a2c-a227-2eccef916434
+		summarizeBy: none
+		sourceColumn: fecha_mes
+
+	partition obras = m
+		mode: import
+		source =
+				let
+				    Origen = Csv.Document(File.Contents(RutaDatos & "pbi_obras_hitos.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Encabezados = Table.PromoteHeaders(Origen, [PromoteAllScalars = true]),
+				    Columnas = Table.SelectColumns(Encabezados, {"fecha", "tipo", "nombre", "empresa", "tension_kv", "potencia_mw", "fecha_mes"}),
+				    VaciosANulo = Table.ReplaceValue(Columnas, "", null, Replacer.ReplaceValue, {"fecha", "tension_kv", "potencia_mw", "fecha_mes"}),
+				    Tipos = Table.TransformColumnTypes(VaciosANulo, {{"fecha", type datetime}, {"tipo", type text}, {"nombre", type text}, {"empresa", type text}, {"tension_kv", type number}, {"potencia_mw", type number}, {"fecha_mes", type datetime}}, "en-US")
+				in
+				    Tipos

@@ -1,0 +1,129 @@
+/// Resumen mensual del sistema: congestión y precios (COES, costos marginales revisados).
+table cmg_mes_sistema
+	lineageTag: 7d2db865-105e-5d0d-9631-5a6762200b27
+
+	/// Año y mes (AAAA-MM).
+	column anio_mes
+		dataType: string
+		isHidden
+		lineageTag: cd50c120-4ed6-5773-a0fa-608dbd64c7c7
+		summarizeBy: none
+		sourceColumn: anio_mes
+
+	/// Primer día del mes; clave hacia dim_fecha.
+	column fecha_mes
+		dataType: dateTime
+		isHidden
+		formatString: mmm yyyy
+		lineageTag: 16c2e0a9-2488-579d-82a3-7e97a720078d
+		summarizeBy: none
+		sourceColumn: fecha_mes
+
+	/// Intervalos de 30 min del mes.
+	column intervalos
+		dataType: int64
+		isHidden
+		formatString: #,0
+		lineageTag: 4f788a3e-45a9-58da-b25a-4c6a556381dc
+		summarizeBy: none
+		sourceColumn: intervalos
+
+	/// Intervalos con congestión significativa (alguna barra con |componente de congestión| >= 1 S/./MWh).
+	column intervalos_cong
+		dataType: int64
+		isHidden
+		formatString: #,0
+		lineageTag: d7b4be83-86fc-5c42-b77d-2fc510fd7f5a
+		summarizeBy: none
+		sourceColumn: intervalos_cong
+
+	/// Horas con congestión significativa.
+	column horas_congestion
+		dataType: double
+		isHidden
+		formatString: #,0
+		lineageTag: 8c935d67-677d-5da0-aa9b-9f40af863608
+		summarizeBy: none
+		sourceColumn: horas_congestion
+
+	/// % del tiempo con congestión.
+	column pct_tiempo_congestion
+		dataType: double
+		isHidden
+		formatString: 0.0
+		lineageTag: a72c3e44-6422-5c81-846e-5ed22eae1669
+		summarizeBy: none
+		sourceColumn: pct_tiempo_congestion
+
+	/// Costo marginal promedio en Santa Rosa 220 kV (barra de referencia, Lima), S/./MWh.
+	column cmg_santa_rosa
+		dataType: double
+		isHidden
+		formatString: #,0.0
+		lineageTag: 8e87499e-9716-533a-9acd-63550714d253
+		summarizeBy: none
+		sourceColumn: cmg_santa_rosa
+
+	/// Costo marginal promedio de todas las barras, S/./MWh.
+	column cmg_prom_barras
+		dataType: double
+		isHidden
+		formatString: #,0.0
+		lineageTag: 47da41ac-44a8-5fb1-9d1f-999b01704d6c
+		summarizeBy: none
+		sourceColumn: cmg_prom_barras
+
+	/// Promedio de la diferencia, en cada media hora, entre la barra más cara y la más barata del país (S/./MWh).
+	column diferencia_max_min
+		dataType: double
+		isHidden
+		formatString: #,0.0
+		lineageTag: 8f7b7d0d-79ec-5028-b31f-09bd4a9ebb78
+		summarizeBy: none
+		sourceColumn: diferencia_max_min
+
+	/// Mediana de esa diferencia.
+	column diferencia_mediana
+		dataType: double
+		isHidden
+		formatString: #,0.0
+		lineageTag: 4e4ce57b-d301-53c4-b113-de84d1f8440d
+		summarizeBy: none
+		sourceColumn: diferencia_mediana
+
+	/// Barras con congestión por intervalo, promedio.
+	column barras_cong_prom
+		dataType: double
+		isHidden
+		formatString: #,0.0
+		lineageTag: a266fd91-d690-508a-bfad-893316b38419
+		summarizeBy: none
+		sourceColumn: barras_cong_prom
+
+	/// Año.
+	column anio
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 450f0b69-1680-5687-8cae-eb5532b92e3b
+		summarizeBy: none
+		sourceColumn: anio
+
+	/// Periodo de la historia: 2020–2024 o 2025–2026.
+	column periodo
+		dataType: string
+		lineageTag: 978b4713-2213-5656-9696-135f30fd1fed
+		summarizeBy: none
+		sourceColumn: periodo
+
+	partition cmg_mes_sistema = m
+		mode: import
+		source =
+				let
+				    Origen = Csv.Document(File.Contents(RutaDatos & "pbi_cmg_mes_sistema.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Encabezados = Table.PromoteHeaders(Origen, [PromoteAllScalars = true]),
+				    Columnas = Table.SelectColumns(Encabezados, {"anio_mes", "fecha_mes", "intervalos", "intervalos_cong", "horas_congestion", "pct_tiempo_congestion", "cmg_santa_rosa", "cmg_prom_barras", "diferencia_max_min", "diferencia_mediana", "barras_cong_prom", "anio", "periodo"}),
+				    VaciosANulo = Table.ReplaceValue(Columnas, "", null, Replacer.ReplaceValue, {"fecha_mes", "intervalos", "intervalos_cong", "horas_congestion", "pct_tiempo_congestion", "cmg_santa_rosa", "cmg_prom_barras", "diferencia_max_min", "diferencia_mediana", "barras_cong_prom", "anio"}),
+				    Tipos = Table.TransformColumnTypes(VaciosANulo, {{"anio_mes", type text}, {"fecha_mes", type datetime}, {"intervalos", Int64.Type}, {"intervalos_cong", Int64.Type}, {"horas_congestion", type number}, {"pct_tiempo_congestion", type number}, {"cmg_santa_rosa", type number}, {"cmg_prom_barras", type number}, {"diferencia_max_min", type number}, {"diferencia_mediana", type number}, {"barras_cong_prom", type number}, {"anio", Int64.Type}, {"periodo", type text}}, "en-US")
+				in
+				    Tipos

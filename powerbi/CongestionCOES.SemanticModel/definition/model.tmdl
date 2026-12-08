@@ -1,0 +1,16 @@
+model Model
+	culture: es-PE
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	discourageImplicitMeasures
+	sourceQueryCulture: es-PE
+
+ref table cmg_mes_sistema
+ref table cmg_mes_barra
+ref table cmg_hora_barra
+ref table eventos
+ref table obras
+ref table costo_zona
+ref table dim_barra
+ref table dim_fecha
+ref table Metricas
+

@@ -1,0 +1,120 @@
+fecha,tipo,nombre,empresa,tension_kv,potencia_mw,fecha_mes
+2020-01-08,Transmisión integrada,Subestación Eléctrica Medio Mundo (lado de 66 kV) y líneas asociadas - Primera Etapa,ENEL DISTRIBUCIÓN PERÚ,66.0,,2020-01-01
+2020-03-05,Transmisión integrada,Ampliación Subestación Puno 220 kV,REDESUR,220.0,,2020-03-01
+2020-03-10,Transmisión integrada,Subestación Chilota 220/22.9 kV,REDESUR,,,2020-03-01
+2020-07-13,Central nueva: Termoelectrica,C.T.B. CALLAO,PETRAMAS,,2.4,2020-07-01
+2020-07-16,Central nueva: Hidroelectrica,C.H. MANTA,PERUANA DE INVERSIONES EN ENERGÍA RENOVABLES S.A.,,20.0,2020-07-01
+2020-08-21,Transmisión integrada,Línea de Transmisión 60 kV L-6710 La Pampa - Manta,PERUANA DE INVERSIONES EN ENERGÍAS RENOVABLES,60.0,,2020-08-01
+2020-11-24,Transmisión integrada,Ampliación 20 - Tocache: Transformador T129-121 de 20/20/7.5 MVA 138/22.9/10 kV,RED DE ENERGIA DEL PERU,10.0,,2020-11-01
+2020-12-04,Transmisión integrada,Ampliación 20 - Tingo María: Transformador T128-121 de 30/10/20 MVA 138/22.9/10.5 kV,RED DE ENERGIA DEL PERU,,,2020-12-01
+2020-12-10,Transmisión integrada,Ampliación 20 - Huanuco: Transformador T130-121 de 50/30/30 MVA 138/24/10.5 kV,RED DE ENERGIA DEL PERU,,,2020-12-01
+2020-12-10,Transmisión integrada,Ampliación 20 - Combapata: Transformador T126-162 de 30/20/20 MVA 138/66/24 kV,RED DE ENERGIA DEL PERU,24.0,,2020-12-01
+2020-12-10,Transmisión integrada,Ampliación 20 - Reque: Transformador T127-262 de 50/50/30 MVA 220/60/22.9 kV,RED DE ENERGIA DEL PERU,,,2020-12-01
+2021-03-25,Transmisión integrada,"LT 220 kV L-2067 y L-2068 Moquegua-Papujune, y S.E. Papujune 220/22.9/10 kV.",ANGLO AMERICAN QUELLAVECO,220.0,,2021-03-01
+2021-04-06,Transmisión integrada,"Ampliación de la S.E. Pariñas, L.T. en 220kV S.E. Pariñas - S.E. La Brea, S.E. La Brea 220/66kV y L.T. en 66kV S.E. La Brea - S.E. GE1 (Etapa 1)",TRANSMANTARO,220.0,,2021-04-01
+2021-04-16,Transmisión integrada,LT 138 kV L-1156 Aguaytía-Pucallpa.,TERNA PERÚ S.A.C.,138.0,,2021-04-01
+2021-05-06,Central nueva: Eolica,C.E. DUNA,GR TARUCA,,18.37,2021-05-01
+2021-05-06,Central nueva: Eolica,CE. HUAMBOS,GR PAINO,,18.37,2021-05-01
+2021-05-15,Central nueva: Hidroelectrica,C.H. LA VIRGEN,LA VIRGEN SAC,,93.76,2021-05-01
+2021-06-25,Transmisión integrada,Unidad Generadora N°1 de la C.H. La Virgen,LA VIRGEN,,,2021-06-01
+2021-06-25,Transmisión integrada,Subestación Eléctrica Medio Mundo 220/66/20 kV y líneas asociadas - Segunda Etapa,ENEL DISTRIBUCIÓN PERÚ,20.0,,2021-06-01
+2021-07-29,Transmisión integrada,Unidad Generadora N°3 de la C.H. La Virgen,LA VIRGEN,,,2021-07-01
+2021-07-31,Transmisión integrada,"Instalaciones del Proyecto ""Etapa I de la C.H. La Virgen""",LA VIRGEN,,,2021-07-01
+2021-08-11,Central nueva: Hidroelectrica,C.H. SANTA ROSA I,CENTRALES SANTA ROSA S.A.C.,,1.22,2021-08-01
+2021-08-11,Central nueva: Hidroelectrica,C.H. SANTA ROSA II,CENTRALES SANTA ROSA S.A.C.,,1.7,2021-08-01
+2021-09-26,Central nueva: Solar,C.S. YARUCAYA,COLCA SOLAR,,1.295,2021-09-01
+2021-10-06,Transmisión integrada,Etapa I: Energización del transformador principal de la turbina a vapor de la C.T. Las Flores y las nuevas celdas en 220kV,KALLPA GENERACIÓN,220.0,,2021-10-01
+2021-10-08,Transmisión integrada,Instalación y puesta en funcionamiento de equipos para las celdas en 138 kV en la S.E. Majes,SEAL,138.0,,2021-10-01
+2021-11-29,Obra planificada,Enlace 500 kV Mantaro–Nueva Yanango–Carapongo (COYA): fecha prevista (contrato 29-ene-2018 + 46 meses),Consorcio Transmantaro,500,,2021-11-01
+2021-12-02,Transmisión integrada,Reemplazo del Transformador 138/69kV de 14MVA de la S.E. Push Back por otro de 37.5MVA,SOUTHERN PERÚ,69.0,,2021-12-01
+2021-12-11,Transmisión integrada,"Segunda Etapa del Proyecto “Ampliación de la S.E. Pariñas, L.T. en 220 kV S.E. Pariñas – S.E. La Brea, S.E. La Brea 220/66 kV y L.T. en 66 kV S.E. La Brea – S.E. GE1"" (LLTT en 66 kV L-6768 y 6769 La Brea - GE1)",TRANSMANTARO,220.0,,2021-12-01
+2022-02-24,Transmisión integrada,Suministro Eléctrico para la Construcción de la C.H. San Gabán III,HYDRO GLOBAL PERÚ S.A.C.,,,2022-02-01
+2022-05-26,Transmisión integrada,Instalación de un Transformador de Potencia en la S.E. Independencia,EMPRESA DE GENERACIÓN ELÉCTRICA DEL SUR,,,2022-05-01
+2022-06-02,Transmisión integrada,Linea de Transmisión 60kV L-6552 SET Piura Centro - SET Castilla,ELECTRONOROESTE,60.0,,2022-06-01
+2022-06-08,Transmisión integrada,Turbina a Vapor de la Central Termoeléctrica las Flores,KALLPA GENERACIÓN,,,2022-06-01
+2022-06-09,Central nueva: Termoelectrica,C.T. LAS FLORES,KALLPA GENERACIÓN S.A.,,321.99,2022-06-01
+2022-06-16,Transmisión integrada,Nuevo Transformador T-46 en la S.E. Tintaya,COMPAÑÍA MINERA ANTAPACCAY,,,2022-06-01
+2022-12-15,Transmisión integrada,Reforzamiento del Sistema de Transmisión Oroya Nueva - Chumpe,STATKRAFT,,,2022-12-01
+2022-12-15,Transmisión integrada,Reforzamiento del Sistema de Transmisión Oroya Nueva - Chumpe,TESUR 4,,,2022-12-01
+2022-12-23,Transmisión integrada,Reubicación y cambio de configuración T a Pi de la S.E. Quebrada Honda,SOUTHERN PERÚ,,,2022-12-01
+2022-12-28,Transmisión integrada,Central Eólica Punta Lomitas de 260 MW – Etapa I,ENGIE,,,2022-12-01
+2023-02-16,Central nueva: Termoelectrica,C.T. OQUENDO,SDF ENERGIA,,32.955,2023-02-01
+2023-03-17,Transmisión integrada,"Upgrade del SVC de la S.E.
+Vizcarra",COMPAÑÍA MINERA ANTAMINA,,,2023-03-01
+2023-06-15,Transmisión integrada,Central Eólica Punta Lomitas de 260 MW – Etapa II,ENGIE,,,2023-06-01
+2023-06-16,Central nueva: Eolica,C.E. PUNTA LOMITAS,ENGIE,,260.0,2023-06-01
+2023-06-24,Transmisión integrada,Enlace Mantaro - Nueva Yanango – Carapongo 500 kV y Subestaciones Asociadas (COYA),TRANSMANTARO,500.0,,2023-06-01
+2023-07-15,Transmisión integrada,Incremento de carga a 185MW – Tercer Molino de Bolas,MINERA LAS BAMBAS S.A.,,,2023-07-01
+2023-07-26,Obra con retraso,COYA entra en operación comercial (~20 meses tarde),Consorcio Transmantaro,500,,2023-07-01
+2023-07-27,Transmisión integrada,Sistema de Almacenamiento de Energía con Banco de Baterías (BESS) para la Regulación Primaria de Frecuencia (RPF) de la C.T. Chilca 1,ENGIE ENERGÍA PERÚ S.A.,,,2023-07-01
+2023-09-23,Transmisión integrada,Reconfiguración de 220 a 500 kV del enlace Planicie – Carabayllo L-5004 y Ampliación de la Subestación Carabayllo,TRANSMANTARO,500.0,,2023-09-01
+2023-09-29,Transmisión integrada,Segunda fase del proyecto “Línea de Transmisión 138 kV L-1398 Plaza - Totoral”,SOUTHERN PERÚ CC,138.0,,2023-09-01
+2023-10-03,Transmisión integrada,Ampliación de la Subestación Planicie 220 kV y Autotransformador AT134 500/220 kV,TRANSMANTARO,220.0,,2023-10-01
+2023-10-04,Central nueva: Termoelectrica,C.T. TUMBES,ELECTROPERU S.A.,,17.5,2023-10-01
+2023-10-19,Transmisión integrada,Subestación Cahuachi (Nazca Nueva) 220/60 kV,TRANSMANTARO,60.0,,2023-10-01
+2023-10-25,Transmisión integrada,Subestación Chincha Nueva 22/60 kV,TRANSMANTARO,60.0,,2023-10-01
+2023-11-14,Transmisión integrada,Subestación Valle del Chira 220/60/22.9 kV,PUERTO MALDONADO TRANSMISORA DE ENERGÍA S.A.C.,,,2023-11-01
+2023-12-17,Central nueva: Hidroelectrica,C.H. QUITARACSA,ENGIE ENERGÍA PERÚ,,58.83,2023-12-01
+2023-12-22,Transmisión integrada,Central Eólica Expansión Punta Lomitas,ENGIE ENERGÍA PERÚ S.A.,,,2023-12-01
+2023-12-24,Central nueva: Eolica,C.E. EXPANSIÓN PUNTA LOMITAS,ENGIE ENERGÍA PERÚ,,36.4,2023-12-01
+2024-01-16,Transmisión integrada,Subestación Puerto Chancay 220/22.9/10 kV,TRANSMANTARO,10.0,,2024-01-01
+2024-02-14,Central nueva: Solar,C.S. CARHUAQUERO,KONDU S.A.C.,,0.55,2024-02-01
+2024-02-23,Transmisión integrada,Central Solar Fotovoltaica Clemesí de 114.93 MW,ENEL GENERACIÓN PERÚ S.A.A.,,,2024-02-01
+2024-02-28,Central nueva: Solar,C.S. CLEMESÍ,ENEL GENERACIÓN S.A.A.,,114.93,2024-02-01
+2024-03-14,Central nueva: Hidroelectrica,C.H. PACHACHACA,STATKRAFT,,9.743,2024-03-01
+2024-03-17,Central nueva: Hidroelectrica,C.H. QUITARACSA,ENGIE ENERGÍA PERÚ S.A.,,58.948,2024-03-01
+2024-03-26,Transmisión integrada,Parque Eólio San Juan de Marcona,ENERGÍA RENOVABLE DEL SUR S.A.,,,2024-03-01
+2024-03-28,Transmisión integrada,Central Térmica Refinería Talara,GM OPERACIONES S.A.C,,,2024-03-01
+2024-04-18,Central nueva: Eolica,C.E. SAN JUAN DE MARCONA,ENERGÍA RENOVABLE DEL SUR S.A.A.,,265.5,2024-04-01
+2024-04-19,Central nueva: Termoelectrica,C.T. REFINERÍA TALARA,GM OPERACIONES S.A.C.,,102.34,2024-04-01
+2024-04-26,Central nueva: Hidroelectrica,C.H. HUALLIN,ASOCIACIÓN SANTA LUCIA DE CHACAS,,2.0,2024-04-01
+2024-05-08,Transmisión integrada,Ampliación de la subestación Chilca y AT133,TRANSMANTARO,,,2024-05-01
+2024-06-28,Transmisión integrada,Parque Eólico Wayra Extensión,ENEL GENERACIÓN PERÚ S.A.A.,,,2024-06-01
+2024-06-29,Central nueva: Eolica,P.E. WAYRA EXTENSIÓN,ENEL GENERACIÓN PERÚ S.A.A.,,177.0,2024-06-01
+2024-08-02,Transmisión integrada,Reconfiguración de 220 a 500 kV del enlace Chilca – Planicie L-5002,TRANSMANTARO,500.0,,2024-08-01
+2024-08-21,Transmisión integrada,Derivación S.E. Ishcayucro 220 kV ,ATN S.A.,220.0,,2024-08-01
+2024-09-07,Transmisión integrada,Central Solar Fotovoltaica Matarani 80 MW,GR CORTARRAMA S.A.C.,,,2024-09-01
+2024-09-10,Transmisión integrada,Sistema de Almacenamiento de Energía con Banco de Baterías (BESS) para la Regulación Primaria de Frecuencia (RPF) de la C.T. Kallpa,KALLPA GENERACIÓN,,,2024-09-01
+2024-09-11,Central nueva: Solar,C.S.F. MATARANI,GR CORTARRAMA,,80.0,2024-09-01
+2024-12-05,Transmisión integrada,Parque Eólio San Juan de Marcona,ENERGÍA RENOVABLE DEL SUR S.A.,,,2024-12-01
+2025-01-24,Central nueva: Hidroelectrica,C.H. ARICOTA II,EGESUR,,12.23,2025-01-01
+2025-02-28,Central nueva: Hidroelectrica,C.H. TUPURI,EMPRESA DE GENERACIÓN ELÉCTRICA SAN GABÁN S.A.,,2.152,2025-02-01
+2025-03-21,Transmisión integrada,Línea de transmisión L-2305 (Chilca-Independencia) de 220 Kv,RED DE ENERGÍA DEL PERÚ S.A.,220.0,,2025-03-01
+2025-05-03,Transmisión integrada,"Etapa 1 del proyecto Central Hidroeléctrica San Gabán III ""Línea de transmisión L-2042 (Pumiri - Paquillusi) de 220 kV, subestaciones asociadas y reactor de línea R1""",HYDRO GLOBAL PERÚ S.A.C.,220.0,,2025-05-01
+2025-05-28,Transmisión integrada,S.E. Cuajone 138/69kV y Líneas de transmisión asociadas,SOUTHERN PERÚ COPPER CORPORATION,69.0,,2025-05-01
+2025-05-28,Transmisión integrada,Etapa 2 del proyecto Central Hidroeléctrica San Gabán III,HYDRO GLOBAL PERÚ S.A.C.,,,2025-05-01
+2025-05-30,Central nueva: Hidroelectrica,C.H. SAN GABÁN III,HYDRO GLOBAL PERÚ S.A.C.,,209.3,2025-05-01
+2025-06-06,Transmisión integrada,Central Solar Fotovoltaica San Martín Solar de 252.4 MW,JOYA SOLAR S.A.C.,,,2025-06-01
+2025-06-07,Central nueva: Solar,C.S.F. SAN MARTÍN SOLAR,JOYA SOLAR S.A.C.,,252.4,2025-06-01
+2025-07-03,Transmisión integrada,Central hidroeléctrica Anashironi 20 MW - Transmisión,VARI ENERGÍA S.A.C.,,,2025-07-01
+2025-07-05,Transmisión integrada,"Enlace 220 kV Pariñas - Nueva Tumbes, Líneas, Subestaciones y ampliaciones asociadas",CONCESIONARIA LÍNEA DE TRANSMISIÓN LA NIÑA S.A.C.,220.0,,2025-07-01
+2025-07-19,Transmisión integrada,Central hidroeléctrica Anashironi 20 MW - Generación,VARI ENERGÍA S.A.C.,,,2025-07-01
+2025-07-23,Central nueva: Hidroelectrica,C.H. ANASHIRONI,VARI ENERGÍA S.A.C.,,20.0,2025-07-01
+2025-07-26,Transmisión integrada,Planta Solar Yura de 28.5 MW,YURA S.A.,,,2025-07-01
+2025-08-16,Central nueva: Termoelectrica,C.T. AGROLMOS,AGROLMOS S.A.,,14.0,2025-08-01
+2025-08-28,Transmisión integrada,"Etapa 1 - Enlace 500 kV La Niña – Piura, Subestaciones, Líneas y Ampliaciones Asociadas",CONCESIONARIA LÍNEA DE TRANSMISIÓN LA NIÑA S.A.C.,500.0,,2025-08-01
+2025-09-02,Transmisión integrada,"Etapa 2 - Enlace 500 kV La Niña – Piura, Subestaciones, Líneas y Ampliaciones Asociadas",CONCESIONARIA LÍNEA DE TRANSMISIÓN LA NIÑA S.A.C.,500.0,,2025-09-01
+2025-09-06,Transmisión integrada,Refuerzo 2 – Ampliación de la S.E. Poroma,ATLANTICA TRANSMISIÓN SUR S.A.,,,2025-09-01
+2025-09-09,Transmisión integrada,Refuerzo 1 – Ampliación de la S.E. Montalvo,ATLANTICA TRANSMISIÓN SUR S.A.,,,2025-09-01
+2025-09-11,Transmisión integrada,Central Solar Fotovoltaica Sunny de 204 MW (Transmisión),KALLPA GENERACIÓN S.A.,,,2025-09-01
+2025-09-17,Transmisión integrada,Línea de transmisión 220 kV Ishcayucro - Raurapata y Subestaciones Asociadas,COMPAÑÍA TRANSMISORA NORPERUANA S.A.C.,220.0,,2025-09-01
+2025-10-18,Transmisión integrada,Central Solar Fotovoltaica Sunny de 204 MW (Generación),KALLPA GENERACIÓN S.A.,,,2025-10-01
+2025-10-22,Central nueva: Solar,C.S.F. SUNNY,KALLPA GENERACIÓN S.A.,,204.0,2025-10-01
+2025-11-05,Transmisión integrada,Subestación Nueva Tumbes 220/60 kV – 75 MVA y LT 60 kV Nueva Tumbes - Tumbes,CONCESIONARIA TRANSMISORA REQUE TUMBES S.A.,60.0,,2025-11-01
+2025-12-05,Central nueva: Termoelectrica,C.T. CASA GRANDE,CASA GRANDE S.A.A.,,25.0,2025-12-01
+2025-12-20,Transmisión integrada,Línea de Transmisión 220 kV L-2331 S.E. Chilota - S.E. San Gabriel,CONENHUA,220.0,,2025-12-01
+2025-12-21,Central nueva: Solar,C.S.F. COENERGY,COENERGY S.A.C.,,0.5049,2025-12-01
+2026-01-20,Transmisión integrada,Central Solar Fotovoltaica Expansión Intipampa de 51.7 MW - Transmisión,ENGIE ENERGÍA PERÚ S.A.A.,,,2026-01-01
+2026-02-14,Transmisión integrada,Central Solar Fotovoltaica Expansión Intipampa de 51.7 MW - Generación,ENGIE ENERGÍA PERÚ S.A.A.,,,2026-02-01
+2026-02-18,Central nueva: Solar,C.S.F. EXPANSIÓN INTIPAMPA,ENGIE ENERGÍA PERÚ S.A.A.,,51.7,2026-02-01
+2026-02-28,Central nueva: Hidroelectrica,C.H. SAN ANTONIO,STATKRAFT,,0.554,2026-02-01
+2026-02-28,Central nueva: Hidroelectrica,C.H. SAN IGNACIO,STATKRAFT,,0.426,2026-02-01
+2026-03-13,Transmisión integrada,Central Solar Fotovoltaica Sunny Expansión de 105 MW - Transmisión,KALLPA GENERACIÓN S.A.,,,2026-03-01
+2026-04-01,Transmisión integrada,Central Solar Fotovoltaica Sunny Expansión de 105 MW - Generación,KALLPA GENERACIÓN S.A.,,,2026-04-01
+2026-04-03,Central nueva: Solar,C.S.F. SUNNY EXPANSIÓN,KALLPA GENERACIÓN S.A.,,105.0,2026-04-01
+2026-05-21,Transmisión integrada,Línea de transmisión 138 kV Puerto Maldonado - Iberia,PUERTO MALDONADO TRANSMISORA DE ENERGÍA S.A.C.,138.0,,2026-05-01
+2026-06-30,Obra planificada,Enlaces 500 kV Huánuco–Tocache–Celendín–Trujillo y Celendín–Piura: previstos para 2026 en el Plan de Transmisión 2020; siguen en construcción,Consorcio Eléctrico Yapay,500,,2026-06-01
+2026-09-03,Central nueva: Hidroelectrica,C.H. HUAYLLACHO,INVERSIONES SHAQSA S.A.C.,,0.2125,2026-09-01
+2026-09-22,Central nueva: Hidroelectrica,C.H. QUITARACSA,ENGIE ENERGÍA PERÚ S.A.A.,,116.96,2026-09-01
+2026-10-13,Transmisión integrada,Transformador de 13 MVA 60/22.9/10 kV de la S.E. Chincha Nueva,ELECTRO DUNAS S.A.A.,10.0,,2026-10-01
+2027-08-26,Obra planificada,LT 500 kV Piura Nueva–Frontera (Perú–Ecuador): POC contractual,Celeo Redes,500,,2027-08-01

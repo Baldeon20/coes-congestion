@@ -1,0 +1,80 @@
+/// Costo estimado de la congestión para la demanda de cada zona (S/), por mes. Aproximación: congestión promedio por mes y hora en una barra representativa × energía de la zona.
+table costo_zona
+	lineageTag: 2036b1a8-7509-5a6b-9713-0eccd26a0d20
+
+	/// Año y mes.
+	column anio_mes
+		dataType: string
+		isHidden
+		lineageTag: bcab8b5b-8fa8-52bb-9855-6cef8f1067d9
+		summarizeBy: none
+		sourceColumn: anio_mes
+
+	/// Norte, Centro o Sur (áreas operativas del COES).
+	column zona
+		dataType: string
+		lineageTag: ba4c329a-abac-5d26-a3a7-5f4db3e4fc6b
+		summarizeBy: none
+		sourceColumn: zona
+
+	/// Barra representativa de la zona.
+	column barra_ref
+		dataType: string
+		lineageTag: 068d6411-3f17-5590-9711-afc3edf12784
+		summarizeBy: none
+		sourceColumn: barra_ref
+
+	/// Energía demandada por la zona (MWh).
+	column energia_mwh
+		dataType: double
+		isHidden
+		formatString: #,0
+		lineageTag: 3c9a5378-c7b3-5f03-947a-4722dce61cd7
+		summarizeBy: none
+		sourceColumn: energia_mwh
+
+	/// Costo estimado de la congestión (S/); negativo = la zona pagó menos.
+	column costo_cong_soles
+		dataType: double
+		isHidden
+		formatString: #,0
+		lineageTag: 9f09b84d-44e0-5bea-b520-c98938f0ff58
+		summarizeBy: none
+		sourceColumn: costo_cong_soles
+
+	/// Energía valorizada al costo marginal (S/).
+	column costo_energia_soles
+		dataType: double
+		isHidden
+		formatString: #,0
+		lineageTag: 26d10a1c-0ebf-5420-96b9-cb84816ae13d
+		summarizeBy: none
+		sourceColumn: costo_energia_soles
+
+	/// Primer día del mes; clave hacia dim_fecha.
+	column fecha_mes
+		dataType: dateTime
+		isHidden
+		formatString: mmm yyyy
+		lineageTag: 87711157-56ee-5760-a234-d457286a47ac
+		summarizeBy: none
+		sourceColumn: fecha_mes
+
+	/// 2026 o 2020–2025 (para resaltar en la historia).
+	column periodo
+		dataType: string
+		lineageTag: c2d0ddeb-3637-5a2f-961d-9b55a2019422
+		summarizeBy: none
+		sourceColumn: periodo
+
+	partition costo_zona = m
+		mode: import
+		source =
+				let
+				    Origen = Csv.Document(File.Contents(RutaDatos & "pbi_costo_congestion_zona.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Encabezados = Table.PromoteHeaders(Origen, [PromoteAllScalars = true]),
+				    Columnas = Table.SelectColumns(Encabezados, {"anio_mes", "zona", "barra_ref", "energia_mwh", "costo_cong_soles", "costo_energia_soles", "fecha_mes", "periodo"}),
+				    VaciosANulo = Table.ReplaceValue(Columnas, "", null, Replacer.ReplaceValue, {"energia_mwh", "costo_cong_soles", "costo_energia_soles", "fecha_mes"}),
+				    Tipos = Table.TransformColumnTypes(VaciosANulo, {{"anio_mes", type text}, {"zona", type text}, {"barra_ref", type text}, {"energia_mwh", type number}, {"costo_cong_soles", type number}, {"costo_energia_soles", type number}, {"fecha_mes", type datetime}, {"periodo", type text}}, "en-US")
+				in
+				    Tipos

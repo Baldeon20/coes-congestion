@@ -1,0 +1,148 @@
+/// Eventos relevantes del SEIN 2020-2026 (COES).
+table eventos
+	lineageTag: e26c289a-f79a-5f06-8c78-30bb78049121
+
+	/// Id del evento en el portal.
+	column id
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: d07061af-92f9-596a-b4ac-e2b08fe9ac40
+		summarizeBy: none
+		sourceColumn: id
+
+	/// Inicio.
+	column inicio
+		dataType: dateTime
+		formatString: dd/mm/yyyy hh:nn
+		lineageTag: e58f58ae-b76f-590e-b04b-9465d33bfc9d
+		summarizeBy: none
+		sourceColumn: inicio
+
+	/// Fin.
+	column final
+		dataType: dateTime
+		formatString: dd/mm/yyyy hh:nn
+		lineageTag: 9e9936a2-e731-5c65-ac96-4ac74fe7a26d
+		summarizeBy: none
+		sourceColumn: final
+
+	/// Fecha de inicio; clave hacia dim_fecha.
+	column fecha
+		dataType: dateTime
+		isHidden
+		formatString: dd/mm/yyyy
+		lineageTag: bf16e856-652f-52dd-bc02-961d7b2a82cf
+		summarizeBy: none
+		sourceColumn: fecha
+
+	/// Hora de inicio.
+	column hora
+		dataType: int64
+		formatString: 0
+		lineageTag: ddcfa55f-fee3-5d70-9c0a-91c9f42045e3
+		summarizeBy: none
+		sourceColumn: hora
+
+	/// Empresa titular.
+	column empresa
+		dataType: string
+		lineageTag: a194df67-7d25-5314-a04a-a63d0cc784fd
+		summarizeBy: none
+		sourceColumn: empresa
+
+	/// Instalación.
+	column ubicacion
+		dataType: string
+		lineageTag: f6bd2fba-f755-558c-a052-0b4f9fc61447
+		summarizeBy: none
+		sourceColumn: ubicacion
+
+	/// Equipo.
+	column equipo
+		dataType: string
+		lineageTag: 21124b43-5a7d-52bd-b5ad-57f3cce9b6d2
+		summarizeBy: none
+		sourceColumn: equipo
+
+	/// Ubicación | equipo.
+	column equipo_id
+		dataType: string
+		lineageTag: b62b0123-a23f-5948-9765-9dba7fd4efa7
+		summarizeBy: none
+		sourceColumn: equipo_id
+
+	/// Familia de equipo (export COES).
+	column familia
+		dataType: string
+		isHidden
+		lineageTag: 94f8d9ab-0b8d-5f79-b8e3-ca9b7975cdef
+		summarizeBy: none
+		sourceColumn: familia
+
+	/// Línea, subestación o tipo de central.
+	column tecnologia
+		dataType: string
+		lineageTag: f409ac95-e399-5b07-a15e-b865e9834a90
+		summarizeBy: none
+		sourceColumn: tecnologia
+
+	/// Desconexión, recierre, situación excepcional u otro.
+	column tipo_evento
+		dataType: string
+		lineageTag: 5fec4892-9eea-5469-8f82-295924c54c10
+		summarizeBy: none
+		sourceColumn: tipo_evento
+
+	/// Desconexión o recierre.
+	column es_falla
+		dataType: boolean
+		isHidden
+		lineageTag: 5db478db-839b-5882-9623-3bbb83c3f4f6
+		summarizeBy: none
+		sourceColumn: es_falla
+
+	/// Tensión mencionada (kV).
+	column kv
+		dataType: double
+		isHidden
+		formatString: #,0
+		lineageTag: b08cf749-c68f-5d98-85d6-c287c9971f1c
+		summarizeBy: none
+		sourceColumn: kv
+
+	/// Tensión >= 220 kV.
+	column red_troncal
+		dataType: boolean
+		isHidden
+		lineageTag: 4f58f1d7-8fef-536a-949f-074406fad295
+		summarizeBy: none
+		sourceColumn: red_troncal
+
+	/// Duración en minutos.
+	column duracion_min
+		dataType: double
+		isHidden
+		formatString: #,0
+		lineageTag: 95a22d06-43aa-5ac3-b08b-993e97fe4ef6
+		summarizeBy: none
+		sourceColumn: duracion_min
+
+	/// Descripción del COES.
+	column descripcion
+		dataType: string
+		lineageTag: 17ef05aa-57b8-53ba-a9a7-a4eb4845f987
+		summarizeBy: none
+		sourceColumn: descripcion
+
+	partition eventos = m
+		mode: import
+		source =
+				let
+				    Origen = Csv.Document(File.Contents(RutaDatos & "pbi_eventos.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Encabezados = Table.PromoteHeaders(Origen, [PromoteAllScalars = true]),
+				    Columnas = Table.SelectColumns(Encabezados, {"id", "inicio", "final", "fecha", "hora", "empresa", "ubicacion", "equipo", "equipo_id", "familia", "tecnologia", "tipo_evento", "es_falla", "kv", "red_troncal", "duracion_min", "descripcion"}),
+				    VaciosANulo = Table.ReplaceValue(Columnas, "", null, Replacer.ReplaceValue, {"id", "inicio", "final", "fecha", "hora", "es_falla", "kv", "red_troncal", "duracion_min"}),
+				    Tipos = Table.TransformColumnTypes(VaciosANulo, {{"id", Int64.Type}, {"inicio", type datetime}, {"final", type datetime}, {"fecha", type datetime}, {"hora", Int64.Type}, {"empresa", type text}, {"ubicacion", type text}, {"equipo", type text}, {"equipo_id", type text}, {"familia", type text}, {"tecnologia", type text}, {"tipo_evento", type text}, {"es_falla", type logical}, {"kv", type number}, {"red_troncal", type logical}, {"duracion_min", type number}, {"descripcion", type text}}, "en-US")
+				in
+				    Tipos

@@ -1,0 +1,53 @@
+/// Calendario diario 2020-2027.
+table dim_fecha
+	lineageTag: c6162cd7-1487-53d9-9b5c-7f11a964ee0f
+	dataCategory: Time
+
+	/// Día calendario.
+	column Fecha
+		isUnique
+		isKey
+		formatString: dd/mm/yyyy
+		lineageTag: 950de8fe-a085-5941-86d4-694461bc9510
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Fecha]
+
+	/// Año calendario.
+	column Año = YEAR ( 'dim_fecha'[Fecha] )
+		dataType: int64
+		formatString: 0
+		lineageTag: 7a48efc9-28c4-5926-a65b-608409f088ce
+		summarizeBy: none
+
+	/// Número de mes.
+	column Mes = MONTH ( 'dim_fecha'[Fecha] )
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: b625881e-ca03-5a23-b9f9-b40c483b5ef9
+		summarizeBy: none
+
+	/// Mes abreviado.
+	column 'Mes Corto' = SWITCH ( MONTH ( 'dim_fecha'[Fecha] ), 1, "Ene", 2, "Feb", 3, "Mar", 4, "Abr", 5, "May", 6, "Jun", 7, "Jul", 8, "Ago", 9, "Sep", 10, "Oct", 11, "Nov", 12, "Dic" )
+		dataType: string
+		lineageTag: 79aec927-4aef-5a5f-8358-7716d2c04543
+		summarizeBy: none
+		sortByColumn: Mes
+
+	/// Primer día del mes.
+	column 'Inicio de Mes' = DATE ( YEAR ( 'dim_fecha'[Fecha] ), MONTH ( 'dim_fecha'[Fecha] ), 1 )
+		dataType: dateTime
+		formatString: mmm yyyy
+		lineageTag: 9c88597c-e606-55de-93fd-78a5fba9f661
+		summarizeBy: none
+
+	/// Lluvias (dic-abr) o estiaje (may-nov).
+	column Temporada = IF ( MONTH ( 'dim_fecha'[Fecha] ) IN { 12, 1, 2, 3, 4 }, "Lluvias", "Estiaje" )
+		dataType: string
+		lineageTag: c2750837-7d68-5ccd-9a75-c82a5fd463ca
+		summarizeBy: none
+
+	partition dim_fecha = calculated
+		mode: import
+		source = SELECTCOLUMNS ( CALENDAR ( DATE ( 2020, 1, 1 ), DATE ( 2027, 12, 31 ) ), "Fecha", [Date] )

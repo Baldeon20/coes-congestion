@@ -1,0 +1,19 @@
+[project]
+name = "coes-congestion"
+version = "0.1.0"
+description = "Congestión de la transmisión eléctrica en el Perú 2020-2026: costos marginales, demanda, fallas y obras del COES, con dashboards en Power BI"
+requires-python = ">=3.11"
+dependencies = [
+    "pandas>=2.2",
+    "openpyxl>=3.1",
+    "matplotlib>=3.8",
+]
+
+[dependency-groups]
+dev = ["pytest>=8.0"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.uv]
+package = false

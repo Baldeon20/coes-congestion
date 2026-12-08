@@ -1,0 +1,96 @@
+/// Medidas del reporte.
+table Metricas
+	lineageTag: 9cc774fc-678e-5358-914a-72fb4300164b
+
+	/// Horas con congestión significativa en el sistema.
+	measure 'Horas con Congestión' = SUM ( 'cmg_mes_sistema'[horas_congestion] )
+		formatString: #,0
+		lineageTag: e6f6b457-fa4c-56e7-a878-4318a779cc77
+
+	/// Parte del tiempo con congestión significativa.
+	measure '% Tiempo con Congestión' = DIVIDE ( SUM ( 'cmg_mes_sistema'[intervalos_cong] ), SUM ( 'cmg_mes_sistema'[intervalos] ) )
+		formatString: 0.0%
+		lineageTag: c0dda68e-1c9a-509e-95f2-a97d156d0931
+
+	/// Diferencia promedio entre la barra más cara y la más barata en la misma media hora (S/./MWh).
+	measure 'Diferencia de Precio Max-Min' = AVERAGE ( 'cmg_mes_sistema'[diferencia_max_min] )
+		formatString: #,0
+		lineageTag: a470d9d4-fbbd-5e10-b1c3-92b882f5fb9a
+
+	/// Costo marginal promedio en Santa Rosa 220 kV (S/./MWh).
+	measure 'CMg Lima' = AVERAGE ( 'cmg_mes_sistema'[cmg_santa_rosa] )
+		formatString: #,0
+		lineageTag: fded9197-c329-5ef7-ac39-0bfc4c5ed4aa
+
+	/// Congestión promedio en valor absoluto (S/./MWh): cuánto separa la congestión el precio de la barra del resto.
+	measure 'Intensidad Congestión Barra' = AVERAGE ( 'cmg_mes_barra'[cong_abs_prom] )
+		formatString: #,0.0
+		lineageTag: a4cf3b4c-db70-577c-84df-b0bb6bb1cd1a
+
+	/// Horas con congestión en las barras del contexto.
+	measure 'Horas Congestión Barra' = SUM ( 'cmg_mes_barra'[horas_congestion] )
+		formatString: #,0
+		lineageTag: 78c668bb-aa77-5de4-a9e3-b700b7c4ebff
+
+	/// Costo marginal promedio de la barra (S/./MWh).
+	measure 'CMg Barra' = AVERAGE ( 'cmg_mes_barra'[cmg_prom] )
+		formatString: #,0.0
+		lineageTag: c328c6b2-4907-53ac-9f92-4071bef23e0a
+
+	/// Componente de congestión promedio (S/./MWh).
+	measure 'Congestión Barra' = AVERAGE ( 'cmg_mes_barra'[cong_prom] )
+		formatString: #,0.0
+		lineageTag: 6d2d824f-a9b1-57fb-aef2-650ac7874a08
+
+	/// Componente de energía promedio (S/./MWh).
+	measure 'Energía Barra' = AVERAGE ( 'cmg_mes_barra'[ener_prom] )
+		formatString: #,0.0
+		lineageTag: ab8bb624-6cee-5bbc-b8be-4804ed34479f
+
+	/// Parte del tiempo con congestión en la barra.
+	measure '% Tiempo Congestión Barra' = DIVIDE ( AVERAGE ( 'cmg_mes_barra'[pct_int_cong] ), 100 )
+		formatString: 0.0%
+		lineageTag: df5c378c-e3a4-507e-b09e-5004862030dc
+
+	/// Congestión absoluta promedio por hora del día (S/./MWh).
+	measure 'Congestión por Hora' = AVERAGE ( 'cmg_hora_barra'[cong_abs_prom] )
+		formatString: #,0.0
+		lineageTag: 586aaf1f-1a68-54f3-9295-8587a2e22427
+
+	/// Desconexiones y recierres en equipos de 220 kV o más.
+	measure 'Fallas Red Troncal' = CALCULATE ( COUNTROWS ( 'eventos' ), 'eventos'[es_falla] = TRUE (), 'eventos'[red_troncal] = TRUE () )
+		formatString: #,0
+		lineageTag: 9206cc6e-61bf-5d63-8325-ab17a29c6b01
+
+	/// Desconexiones y recierres.
+	measure 'Fallas' = CALCULATE ( COUNTROWS ( 'eventos' ), 'eventos'[es_falla] = TRUE () )
+		formatString: #,0
+		lineageTag: 53b92b1c-bf46-5800-b308-59908507af2a
+
+	/// Costo estimado de la congestión para la demanda, en millones de soles.
+	measure 'Sobrecosto Congestión (M S/)' = DIVIDE ( SUM ( 'costo_zona'[costo_cong_soles] ), 1000000 )
+		formatString: #,0.0
+		lineageTag: e22862fb-b89a-57d2-90f1-0895bd8861ba
+
+	/// Sobrecosto estimado para la demanda del norte, en millones de soles.
+	measure 'Sobrecosto Norte (M S/)' = CALCULATE ( [Sobrecosto Congestión (M S/)], 'costo_zona'[zona] = "Norte" )
+		formatString: #,0.0
+		lineageTag: e9bf2b3c-b11b-5193-a944-6b6346a6ba1a
+
+	/// Potencia de centrales nuevas (MW).
+	measure 'MW Nuevos' = SUM ( 'obras'[potencia_mw] )
+		formatString: #,0
+		lineageTag: 92ba9db4-8429-5753-9b1e-c9a7b59594c9
+
+	/// Obras de transmisión integradas al SEIN.
+	measure 'Obras de Transmisión' = CALCULATE ( COUNTROWS ( 'obras' ), 'obras'[tipo] = "Transmisión integrada" )
+		formatString: #,0
+		lineageTag: db1bc482-e785-5aec-a2d1-fcca63b885d7
+
+	partition Metricas = m
+		mode: import
+		source =
+				let
+				    Tabla = #table(type table [Columna = text], {})
+				in
+				    Tabla

@@ -1,0 +1,165 @@
+empresa,proyecto,fecha_integracion,observaciones,tension_kv_max,anio
+EGEJUNIN,LT 60kV Runatullo III - Concepción (L-6073),2015-01-20,,60.0,2015
+COELVISAC,LT 220kV Felam - Tierras Nuevas (L-2163) y Subestaciones Asociadas,2015-02-14,,220.0,2015
+ISA,Transformador Provisional 30/30/9 MVA 132/60/22.9 kV en la Subestación Pucallpa - Proyecto Ampliación 3,2015-02-19,,,2015
+RED DE ENERGIA DEL PERU,Modificación de la LT 220 kV San Juan - Chilca (L-2093),2015-03-17,,220.0,2015
+RED DE ENERGIA DEL PERU,Nueva LT 220 kV San Juan - Chilca (L-2092),2015-03-20,,220.0,2015
+ENERGIA EOLICA,LT 220kV Pariñas - Campana (L-2161),2015-05-08,,220.0,2015
+REP,Celda de 220kV de la Linea L-2161 en la Subestación Pariñas,2015-05-14,,220.0,2015
+RED DE ENERGIA DEL PERU,Subestación Reque,2015-06-24,,,2015
+ATN 2,Lineas de Transmisión de 220 kV Cotaruse - Las Bambas,2015-06-26,,220.0,2015
+PLANTA DE RESERVA FRIA DE GENERACION ETEN,Linea de Transmisión 220 kV Reque - Eten,2015-07-02,,220.0,2015
+EMPRESA DE GENERACIÓN ELECTRICA CHEVES,Linea de Transmisión de 220 kV L-2281 Huacho - Cheves,2015-07-08,,220.0,2015
+TRANSMANTARO,SGT Linea de Transmisión Machupicchu - Abancay - Cotaruse en 220 kV (Proyecto MACO),2015-07-11,,220.0,2015
+ENERSUR,Linea de Transmisión 220 kV L-2277 Quitaracsa - Kiman Ayllu,2015-08-01,,220.0,2015
+ATN 1,Subestación San Jose 500/220 kV y las Lineas de Transmisión de 220 kV San Jose - San Luis,2015-09-01,,220.0,2015
+ISA,Repotenciación de la Linea de Transmisión de 138 kV L-1125 Aguaytía - Pucallpa,2015-09-11,,138.0,2015
+CERRO VERDE,Linea de Transmisión 220 kV L-2167 Reque - Recka,2015-09-25,,220.0,2015
+EDEGEL,Linea de Transmisión 60 kV L-6060 Moyopampa - Salamanca,2015-09-29,,60.0,2015
+ATN 1,SVC de la Subestación San Jose,2015-12-12,,,2015
+RED DE ENERGIA DEL PERU,Celda de 138kV L-1145 en la S.E. Tingo María,2015-12-24,,138.0,2015
+RED DE ENERGIA DEL PERU,Subestación Amarilis 138 kV,2016-01-14,,138.0,2016
+RED DE ENERGIA DEL PERU,Repotenciación de la L.T. 220kV L-2243 (Zapallal - Ventanilla) - Ampliación 15,2016-01-20,,220.0,2016
+RED DE ENERGIA DEL PERU,L.T. 220kV L-2247 (Ventanilla - Chavarria) - Ampliación 15,2016-01-20,,220.0,2016
+RED DE ENERGIA DEL PERU,Repotenciación de la L.T. 220kV L-2242 (Zapallal - Ventanilla) - Ampliación 15,2016-02-02,,220.0,2016
+RED DE ENERGIA DEL PERU,Repotenciación de la L.T. 138kV L-1120 de 45 a 75 MVA - Ampliación 16,2016-02-09,,138.0,2016
+EMPRESA DE GENERACIÓN HUALLAGA,Lineas de Transmisión 220kV Paragsha - Chaglla (L-2150/L-2151),2016-03-12,,220.0,2016
+LUZ DEL SUR,Nueva Subestación Asia,2016-03-08,,,2016
+LUZ DEL SUR,Nueva Subestación Alto Pradera,2016-04-22,,,2016
+SAMAY,Linea de Transmisión de 500kV L-5038 San José - Puerto Bravo,2016-05-26,,500.0,2016
+ENGIE,Linea de Transmisión de 220 kV L-2121 SE Chilca 1 - TG41 CT Chilca 1,2016-05-26,,220.0,2016
+ISA,SVC Plus (STATCOM) de -50/+50 MVAr en la SE Pucallpa,2016-07-01,,,2016
+ISA,Transformador T111-161 de 55/55/18 MVA 138/60/10kV en la S.E. Pucallpa,2016-07-07,,10.0,2016
+ISA,"Autotransformador T110-212 de 60/60/20 MVA 220/138/22,9kV en la SE Aguaytia",2016-07-27,,,2016
+CERRO DEL AGUILA,Linea de Transmisión de 220 kV L-2141 S.E. Cerro del Aguila - S.E. Campo Armiño,2016-08-03,,220.0,2016
+RED DE ENERGIA DEL PERU,Cambio de Configuración de T a PI en la Subestación Combapata 138kV,2016-11-29,,138.0,2016
+SHOUGANG HIERRO PERU,"Linea de 220kV L-2299 S.E.Marcona - S.E. El Hierro, y Subestaciones",2016-12-24,,220.0,2016
+GLORIA S.A.,Nueva S.E. Gloria 60kV,2017-01-11,,60.0,2017
+RED DE ENERGIA DEL PERU,Compensación Capacitiva de 2x7 MVAr en la Subestación Puno - Ampliación 17,2017-01-12,,,2017
+ENGIE,Linea 220kV Chilca1 - Chilca2 TV42 (L-2122),2017-01-20,,220.0,2017
+LUZ DEL SUR,Lineas de Transmisión 220kV Industriales - San Luis y Subestaciones Asociadas,2017-02-01,,220.0,2017
+SEAL,Linea de Transmisión 138kV Socabaya - Parque Industrial y Subestaciones Asociadas,2017-02-01,,138.0,2017
+CONENHUA,Linea de Trasnmisión 138 kV Talta - Tambomayo y Subestaciones Asociadas,2017-02-04,,138.0,2017
+RED DE ENERGIA DEL PERU,Transformador de Potencia T113-261 220/66/10kV 30/30/10 MVA de la Subestación Paramonga Nueva - Ampliación 17,2017-02-16,,10.0,2017
+ENGIE,Linea de Transmisión 500 kV L-5039 Ilo 4 - Montalvo y Subestaciones Asociadas,2017-02-25,,500.0,2017
+RED DE ENERGIA DEL PERU,Ampliación de Capacidad de Transformacion 220/60/10 kV 100/100/30 MVA y cambio de configuración de simple a doble barra en 60kV - Ampliación 17 ,2017-03-07,,60.0,2017
+RED DE ENERGIA DEL PERU,Ampliación de Capacidad de 152 MVA a 180 MVA de las Lineas de Transmisión 220kV Talara - Pariñas (L-2295) y Pariñas - Piura Oeste (L-2248) ,2017-05-09,,220.0,2017
+SEAL,Subestación Jesús e Interconexión a la Linea 138kV Santuario - Socabaya,2017-05-13,,138.0,2017
+RED DE ENERGIA DEL PERU,Cambio de Configuración en 220kV de simple barra a doble barra de la Subestación Huancavelica (FRIASPATA),2017-05-24,,220.0,2017
+EMPRESA ELECTRICA AGUA AZUL,Intalaciones de Transmisión Asociadas a la Central Hidroelectrica Potreros,2017-07-11,,,2017
+TRANSMANTARO,Lineas de Transmisión de 220 kV La Planicie - Industriales y Subestaciones Asociadas,2017-07-27,,220.0,2017
+SOUTHERN PERU,Lineas de Transmisión de 220kV Ilo 3 - Moquegua,2017-08-24,,220.0,2017
+TRANSMANTARO,Cambio de configuración de la S.E. Cotaruse 220kV a la configuración Interruptor y Medio,2017-09-05,,220.0,2017
+TRANSMANTARO,Subestación Orcotuna 220kV,2017-10-21,,220.0,2017
+CONSECIONARIA LINEA DE TRANMISIÓN CCNCM,Lineas de Transmisión 220kV Carhuaquero - Cajamarca Norte - Caclic - Moyobamba,2017-10-20,,220.0,2017
+TRANSMANTARO,LT en 500 kV Mantaro – Marcona – Socabaya – Montalvo y Subestaciones Asociadas,2017-10-20,,500.0,2017
+RED DE ENERGIA DEL PERU,Transformador Provisional T115-261 en la S.E. Piura Oeste,2017-11-03,,,2017
+RED DE ENERGIA DEL PERU,Ampliación de la S.E. Santo Domingo de los Olleros en 500kV,2017-12-13,,500.0,2017
+TRANSMANTARO,Lineas de Transmisión de 220kV Colcabamba - Cerro del Aguila (L-2140 y L-2141),2018-03-20,,220.0,2018
+ENEL GREEN POWER PERÚ,Linea de Transmisión 220 kV Rubí - Montalvo L-2037  y Subestaciones asociadas,2018-02-01,,220.0,2018
+EMPRESA DE GENERACIÓN ELÉCTRICA SANTA ANA,Línea de Transmisión de 60 kV Santa Ana - Chanchamayo L-6085 y Subestaciones Asociadas,2018-02-28,,60.0,2018
+TRANSMANTARO,Línea de Transmisión 220 kV Friaspata - Mollepata,2018-03-07,,220.0,2018
+TRANSMANTARO,Banco de Reactores de 100 MVAR -500 kV en la Subestación La Niña,2018-03-15,,500.0,2018
+EMPRESA DE GENERACIÓN ELÉCTRICA SANTA ANA,Línea de Transmisión 60 kV Chanchamayo - Puntayacu - La Virgen,2018-03-14,,60.0,2018
+TRANSMANTARO,Líneas de Transmisión de 220 kV Colcabamba - Cerro del Águila (L-2140 y L-2141),2018-03-20,,220.0,2018
+ENGIE,Instalaciones de Transmisión para la Subestación Intipampa 138 kV,2018-03-24,,138.0,2018
+SOUTHERN PERÚ,Subestación Plaza Toquepala y Líneas de Transmisión L-1385 / L- 1395,2018-04-06,,,2018
+TRANSMISORA ELÉCTRICA DEL SUR 2,Línea de Transmisión 220 kV Azángaro - Juliaca - Puno,2018-04-20,,220.0,2018
+ENEL GREEN POWER PERÚ,Línea de Transmisión 220 kV Flamenco - Poroma (L-2082),2018-05-23,,220.0,2018
+SEAL,Línea 60 kV Bella Unión - Chala (L-6675) y Subestaciones Asociadas,2018-08-28,,60.0,2018
+SOUTHERN PERÚ,Línea de Transmisión 138 kV Subestación Ilo 3 - Subestación Plaza Toquepala,2018-10-10,,138.0,2018
+TRANSMANTARO,"Proyecto Primera Etapa de la Subestación Carapongo y enlaces de conexión a líneas asociadas, exceptuando la conexión de los enlaces de líneas de 220 kV a la S.E. Callahuanca",2018-10-24,,220.0,2018
+ELECTROSUR,Línea de Transmisión 66 kV Subestación Los Héroes - Subestación Parque Industrial,2018-12-13,,66.0,2018
+ANDEAN POWER,Línea de Transmisión 60 kV Subestación Carhuac - Subestación Callahuanca,2018-12-22,,60.0,2018
+RED DE ENERGIA DEL PERU,Seccionamiento de la Línea de Transmisión en 220 kV Piura - Felam y enlace con la S.E. La Niña en la Subestación en la Subestación La Niña,2019-02-07,,220.0,2019
+RED DE ENERGIA DEL PERU,Banco de Condensadores 20 MVAR (6.7 MVAR y 13.3 MVAR) en la Subestación Zorritos,2019-02-14,,,2019
+RED DE ENERGIA DEL PERU,Cambio de Configuración de Simple a Doble Barra en 60 kV de la Subestación Guadalupe,2019-02-15,,60.0,2019
+RED DE ENERGIA DEL PERU,"Ampliación de Transformación 220/60/22.9 kV, 50/65 MVA (ONAN/ONAF) en Subestación Zorritos",2019-02-16,,,2019
+LUZ DEL SUR,Subestación San Miguel 220/60/22.9 kV y Líneas asociadas,2019-06-13,,,2019
+LUZ DEL SUR,Subestación Manchay 220/60/10 kV y Líneas asociadas,2019-06-13,,10.0,2019
+ELECTRO ZAÑA,Línea de Transmisión 60 kV SE Zaña - SE Cayalti (L-6547),2019-03-12,,60.0,2019
+EMPRESA TRANSMISORA DE CAJABAMBA,Subestación Pampa Honda 220 kV ,2019-04-10,,220.0,2019
+TRANSMANTARO,"Líneas 220 kV Carapongo - Callahuanca pertenecientes al Proyecto ""Primera Etapa de la Subestación Carapongo y enlaces de conexión a líneas asociadas""",2019-05-14,,220.0,2019
+RED DE ENERGIA DEL PERU,Transformador T117-261 220/60/10 kV - 100/100/60 MVA en la Subestación Piura Oeste,2019-05-14,,10.0,2019
+TRANSMISORA ELÉCTRICA DEL SUR 3,Línea de Transmisión 220 kV Montalvo - Los Heroes y Transformador TR-2 en la S.E. Los Heroes - sin considerar la reubicación de equipos en el patio de 220 kV de la S.E. Los Héroes,2019-06-06,,220.0,2019
+RED DE ENERGIA DEL PERU,Transformador T66-121 para la operación en paralelo con el Transformador T35-121 en la Subestación Tocache,2019-06-08,,,2019
+MARCOBRE,"Línea de Transmisión 220 kV L-2083 Poroma - Mina Justa, y Subestación Mina Justa",2019-07-06,,220.0,2019
+TRANSMISORA ELÉCTRICA DEL SUR 3,"Adecuación y Reubicación de equipos en el patio de 220 kV de la S.E. Los Héroes, asociado al proyecto ínea de transmisión 220 kV Montalvo - Los Héroes y Subestaciones Asociadas",2019-08-17,,220.0,2019
+GENERACIÓN ANDINA,LT 138 kV SE Tingo María – SE 8 de agosto (L-1145),2019-11-19,COES/D/DP-1745-2019,138.0,2019
+ENEL DISTRIBUCIÓN PERÚ,Subestación Eléctrica Medio Mundo (lado de 66 kV) y líneas asociadas - Primera Etapa,2020-01-08,COES/D/DP-017-2020,66.0,2020
+REDESUR,Ampliación Subestación Puno 220 kV,2020-03-05,COES/D/DP-263-2020,220.0,2020
+REDESUR,Subestación Chilota 220/22.9 kV,2020-03-10,COES/D/DP-275-2020,,2020
+PERUANA DE INVERSIONES EN ENERGÍAS RENOVABLES,Línea de Transmisión 60 kV L-6710 La Pampa - Manta,2020-08-21,COES/D/DP-812-2020,60.0,2020
+RED DE ENERGIA DEL PERU,Ampliación 20 - Huanuco: Transformador T130-121 de 50/30/30 MVA 138/24/10.5 kV,2020-12-10,COES/D/DP-1290-2020,,2020
+RED DE ENERGIA DEL PERU,Ampliación 20 - Tocache: Transformador T129-121 de 20/20/7.5 MVA 138/22.9/10 kV,2020-11-24,COES/D/DP-1216-2020,10.0,2020
+RED DE ENERGIA DEL PERU,Ampliación 20 - Tingo María: Transformador T128-121 de 30/10/20 MVA 138/22.9/10.5 kV,2020-12-04,COES/D/DP-1268-2020,,2020
+RED DE ENERGIA DEL PERU,Ampliación 20 - Combapata: Transformador T126-162 de 30/20/20 MVA 138/66/24 kV,2020-12-10,COES/D/DP-1289-2020,24.0,2020
+RED DE ENERGIA DEL PERU,Ampliación 20 - Reque: Transformador T127-262 de 50/50/30 MVA 220/60/22.9 kV,2020-12-10,COES/D/DP-1288-2020,,2020
+TRANSMANTARO,"Ampliación de la S.E. Pariñas, L.T. en 220kV S.E. Pariñas - S.E. La Brea, S.E. La Brea 220/66kV y L.T. en 66kV S.E. La Brea - S.E. GE1 (Etapa 1)",2021-04-06,COES/D/DP-472-2021,220.0,2021
+ANGLO AMERICAN QUELLAVECO,"LT 220 kV L-2067 y L-2068 Moquegua-Papujune, y S.E. Papujune 220/22.9/10 kV.",2021-03-25,COES/D/DP-391-2021,220.0,2021
+TERNA PERÚ S.A.C.,LT 138 kV L-1156 Aguaytía-Pucallpa.,2021-04-16, COES/D/DP-577-2021,138.0,2021
+ENEL DISTRIBUCIÓN PERÚ,Subestación Eléctrica Medio Mundo 220/66/20 kV y líneas asociadas - Segunda Etapa,2021-06-25, COES/D/DP-913-2021,20.0,2021
+LA VIRGEN,Unidad Generadora N°1 de la C.H. La Virgen,2021-06-25, COES/D/DP-912-2021,,2021
+LA VIRGEN,Unidad Generadora N°3 de la C.H. La Virgen,2021-07-29,COES/D/DP-1133-2021,,2021
+LA VIRGEN,"Instalaciones del Proyecto ""Etapa I de la C.H. La Virgen""",2021-07-31, COES/D/DP-1147-2021,,2021
+KALLPA GENERACIÓN,Etapa I: Energización del transformador principal de la turbina a vapor de la C.T. Las Flores y las nuevas celdas en 220kV,2021-10-06, COES/D/DP-1484-2021,220.0,2021
+SEAL,Instalación y puesta en funcionamiento de equipos para las celdas en 138 kV en la S.E. Majes,2021-10-08, COES/D/DP-1500-2021,138.0,2021
+SOUTHERN PERÚ,Reemplazo del Transformador 138/69kV de 14MVA de la S.E. Push Back por otro de 37.5MVA,2021-12-02, COES/D/DP-1832-2021,69.0,2021
+TRANSMANTARO,"Segunda Etapa del Proyecto “Ampliación de la S.E. Pariñas, L.T. en 220 kV S.E. Pariñas – S.E. La Brea, S.E. La Brea 220/66 kV y L.T. en 66 kV S.E. La Brea – S.E. GE1"" (LLTT en 66 kV L-6768 y 6769 La Brea - GE1)",2021-12-11, COES/D/DP-1878-2021,220.0,2021
+HYDRO GLOBAL PERÚ S.A.C.,Suministro Eléctrico para la Construcción de la C.H. San Gabán III,2022-02-24,COES/D/DP-248-2022,,2022
+COMPAÑÍA MINERA ANTAPACCAY,Nuevo Transformador T-46 en la S.E. Tintaya,2022-06-16,COES/D/DP-901-2022,,2022
+EMPRESA DE GENERACIÓN ELÉCTRICA DEL SUR,Instalación de un Transformador de Potencia en la S.E. Independencia,2022-05-26,COES/D/DP-789-2022,,2022
+ELECTRONOROESTE,Linea de Transmisión 60kV L-6552 SET Piura Centro - SET Castilla,2022-06-02,COES/D/DP-836-2022,60.0,2022
+KALLPA GENERACIÓN,Turbina a Vapor de la Central Termoeléctrica las Flores,2022-06-08,COES/D/DP-875-2022,,2022
+STATKRAFT,Reforzamiento del Sistema de Transmisión Oroya Nueva - Chumpe,2022-12-15,COES/D/DP-1577-2022,,2022
+TESUR 4,Reforzamiento del Sistema de Transmisión Oroya Nueva - Chumpe,2022-12-15,COES/D/DP-1576-2022,,2022
+ENGIE,Central Eólica Punta Lomitas de 260 MW – Etapa I,2022-12-28,COES/D/DP-1620-2022,,2022
+SOUTHERN PERÚ,Reubicación y cambio de configuración T a Pi de la S.E. Quebrada Honda,2022-12-23,COES/D/DP-1607-2022,,2022
+COMPAÑÍA MINERA ANTAMINA,"Upgrade del SVC de la S.E.
+Vizcarra",2023-03-17,COES/D/DP-270-2023,,2023
+ENGIE,Central Eólica Punta Lomitas de 260 MW – Etapa II,2023-06-15,COES/D/DP-652-2023,,2023
+TRANSMANTARO,Enlace Mantaro - Nueva Yanango – Carapongo 500 kV y Subestaciones Asociadas (COYA),2023-06-24,COES/D/DP-686-2023,500.0,2023
+MINERA LAS BAMBAS S.A.,Incremento de carga a 185MW – Tercer Molino de Bolas,2023-07-15,COES/D/DP-745-2023,,2023
+ENGIE ENERGÍA PERÚ S.A.,Sistema de Almacenamiento de Energía con Banco de Baterías (BESS) para la Regulación Primaria de Frecuencia (RPF) de la C.T. Chilca 1,2023-07-27,COES/D/DP-799-2023,,2023
+TRANSMANTARO,Reconfiguración de 220 a 500 kV del enlace Planicie – Carabayllo L-5004 y Ampliación de la Subestación Carabayllo,2023-09-23,COES/D/DP-1019-2023,500.0,2023
+SOUTHERN PERÚ CC,Segunda fase del proyecto “Línea de Transmisión 138 kV L-1398 Plaza - Totoral”,2023-09-29,COES/D/DP-1036-2023,138.0,2023
+TRANSMANTARO,Ampliación de la Subestación Planicie 220 kV y Autotransformador AT134 500/220 kV,2023-10-03,COES/D/DP-1050-2023,220.0,2023
+TRANSMANTARO,Subestación Cahuachi (Nazca Nueva) 220/60 kV,2023-10-19,COES/D/DP-1106-2023,60.0,2023
+TRANSMANTARO,Subestación Chincha Nueva 22/60 kV,2023-10-25,COES/D/DP-1119-2023,60.0,2023
+PUERTO MALDONADO TRANSMISORA DE ENERGÍA S.A.C.,Subestación Valle del Chira 220/60/22.9 kV,2023-11-14,COES/D/DP-1175-2023,,2023
+ENGIE ENERGÍA PERÚ S.A.,Central Eólica Expansión Punta Lomitas,2023-12-22,COES/D/DP-1267-2023,,2023
+TRANSMANTARO,Subestación Puerto Chancay 220/22.9/10 kV,2024-01-16,COES/D/DP-046-2024,10.0,2024
+ENEL GENERACIÓN PERÚ S.A.A.,Central Solar Fotovoltaica Clemesí de 114.93 MW,2024-02-23,COES/D/DP-155-2024,,2024
+ENERGÍA RENOVABLE DEL SUR S.A.,Parque Eólio San Juan de Marcona,2024-03-26,COES/D/DP-265-2024,,2024
+GM OPERACIONES S.A.C,Central Térmica Refinería Talara,2024-03-28,COES/D/DP-268-2024,,2024
+TRANSMANTARO,Ampliación de la subestación Chilca y AT133,2024-05-08,COES/D/DP-418-2024,,2024
+ENEL GENERACIÓN PERÚ S.A.A.,Parque Eólico Wayra Extensión,2024-06-28,COES/D/DP-624-2024,,2024
+TRANSMANTARO,Reconfiguración de 220 a 500 kV del enlace Chilca – Planicie L-5002,2024-08-02,COES/D/DP-722-2024,500.0,2024
+ATN S.A.,Derivación S.E. Ishcayucro 220 kV ,2024-08-21,COES/D/DP-775-2024,220.0,2024
+KALLPA GENERACIÓN,Sistema de Almacenamiento de Energía con Banco de Baterías (BESS) para la Regulación Primaria de Frecuencia (RPF) de la C.T. Kallpa,2024-09-10,COES/D/DP-850-2024,,2024
+GR CORTARRAMA S.A.C.,Central Solar Fotovoltaica Matarani 80 MW,2024-09-07,COES/D/DP-847-2024,,2024
+ENERGÍA RENOVABLE DEL SUR S.A.,Parque Eólio San Juan de Marcona,2024-12-05,"COES/D/DP-1187-2024, se integra el Aerogenerador 7.2 de 5.9 MW con lo cual el Parque Eólico San Juan de Marcona alcanza una potencia de 135.7 MW.",,2024
+RED DE ENERGÍA DEL PERÚ S.A.,Línea de transmisión L-2305 (Chilca-Independencia) de 220 Kv,2025-03-21,COES/D/DP-242-2025,220.0,2025
+HYDRO GLOBAL PERÚ S.A.C.,"Etapa 1 del proyecto Central Hidroeléctrica San Gabán III ""Línea de transmisión L-2042 (Pumiri - Paquillusi) de 220 kV, subestaciones asociadas y reactor de línea R1""",2025-05-03,COES/D/DP-387-2025,220.0,2025
+SOUTHERN PERÚ COPPER CORPORATION,S.E. Cuajone 138/69kV y Líneas de transmisión asociadas,2025-05-28,COES/D/DP-463-2025,69.0,2025
+HYDRO GLOBAL PERÚ S.A.C.,Etapa 2 del proyecto Central Hidroeléctrica San Gabán III,2025-05-28,COES/D/DP-465-2025,,2025
+JOYA SOLAR S.A.C.,Central Solar Fotovoltaica San Martín Solar de 252.4 MW,2025-06-06,COES/D/DP-496-2025,,2025
+VARI ENERGÍA S.A.C.,Central hidroeléctrica Anashironi 20 MW - Transmisión,2025-07-03,"COES/D/DP-591-2025, se integra las instalaciones de transmisión LT 1184 de 138 kV Campas-Santa Ana, Autotransformador AT-1 220/138/23 kV - 100/100/25 MVA en la SE Campas y el Transformador TP-138-02 138/22.9/13.8 kV - 75/25/50 MVA en la SE Santa Ana.",,2025
+CONCESIONARIA LÍNEA DE TRANSMISIÓN LA NIÑA S.A.C.,"Enlace 220 kV Pariñas - Nueva Tumbes, Líneas, Subestaciones y ampliaciones asociadas",2025-07-05,COES/D/DP-597-2025,220.0,2025
+YURA S.A.,Planta Solar Yura de 28.5 MW,2025-07-26,COES/D/DP-646-2025,,2025
+VARI ENERGÍA S.A.C.,Central hidroeléctrica Anashironi 20 MW - Generación,2025-07-19,"COES/D/DP-631-2025, se integra las instalaciones de generación G1 de 20 MW.",,2025
+CONCESIONARIA LÍNEA DE TRANSMISIÓN LA NIÑA S.A.C.,"Etapa 1 - Enlace 500 kV La Niña – Piura, Subestaciones, Líneas y Ampliaciones Asociadas",2025-08-28,COES/D/DP-788-2025,500.0,2025
+CONCESIONARIA LÍNEA DE TRANSMISIÓN LA NIÑA S.A.C.,"Etapa 2 - Enlace 500 kV La Niña – Piura, Subestaciones, Líneas y Ampliaciones Asociadas",2025-09-02,COES/D/DP-804-2025,500.0,2025
+ATLANTICA TRANSMISIÓN SUR S.A.,Refuerzo 2 – Ampliación de la S.E. Poroma,2025-09-06,COES/D/DP-819-2025,,2025
+KALLPA GENERACIÓN S.A.,Central Solar Fotovoltaica Sunny de 204 MW (Transmisión),2025-09-11,COES/D/DP-833-2025,,2025
+ATLANTICA TRANSMISIÓN SUR S.A.,Refuerzo 1 – Ampliación de la S.E. Montalvo,2025-09-09,COES/D/DP-826-2025,,2025
+COMPAÑÍA TRANSMISORA NORPERUANA S.A.C.,Línea de transmisión 220 kV Ishcayucro - Raurapata y Subestaciones Asociadas,2025-09-17,COES/D/DP-853-2025,220.0,2025
+KALLPA GENERACIÓN S.A.,Central Solar Fotovoltaica Sunny de 204 MW (Generación),2025-10-18,COES/D/DP-989-2025,,2025
+CONCESIONARIA TRANSMISORA REQUE TUMBES S.A.,Subestación Nueva Tumbes 220/60 kV – 75 MVA y LT 60 kV Nueva Tumbes - Tumbes,2025-11-05,COES/D/DP-1054-2025,60.0,2025
+CONENHUA,Línea de Transmisión 220 kV L-2331 S.E. Chilota - S.E. San Gabriel,2025-12-20,COES/D/DP-1173-2025,220.0,2025
+ENGIE ENERGÍA PERÚ S.A.A.,Central Solar Fotovoltaica Expansión Intipampa de 51.7 MW - Transmisión,2026-01-20,COES/D/DP-030-2026,,2026
+ENGIE ENERGÍA PERÚ S.A.A.,Central Solar Fotovoltaica Expansión Intipampa de 51.7 MW - Generación,2026-02-14,COES/D/DP-104-2026,,2026
+KALLPA GENERACIÓN S.A.,Central Solar Fotovoltaica Sunny Expansión de 105 MW - Transmisión,2026-03-13,COES/D/DP-156-2026,,2026
+KALLPA GENERACIÓN S.A.,Central Solar Fotovoltaica Sunny Expansión de 105 MW - Generación,2026-04-01,COES/D/DP-189-2026,,2026
+PUERTO MALDONADO TRANSMISORA DE ENERGÍA S.A.C.,Línea de transmisión 138 kV Puerto Maldonado - Iberia,2026-05-21,COES/D/DP-335-2026,138.0,2026
+ELECTRO DUNAS S.A.A.,Transformador de 13 MVA 60/22.9/10 kV de la S.E. Chincha Nueva,2026-10-13,COES/D/DP-680-2026,10.0,2026

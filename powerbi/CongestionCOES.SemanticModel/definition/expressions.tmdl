@@ -1,0 +1,4 @@
+/// Carpeta que contiene los CSV pbi_*.csv, terminada en \. Si mueves el proyecto, edita este parámetro (Transformar datos > Editar parámetros) o ejecuta python scripts/build_pbip.py --ruta <carpeta>.
+expression RutaDatos = "C:\ruta\a\coes-congestion\data\processed\" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
+	lineageTag: 28b7589c-29d1-5283-ba92-525ef48262ab
+

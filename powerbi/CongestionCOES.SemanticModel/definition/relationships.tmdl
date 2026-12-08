@@ -1,0 +1,32 @@
+relationship cmg_mes_sistema_fecha_mes_dim_fecha
+	fromColumn: cmg_mes_sistema.fecha_mes
+	toColumn: dim_fecha.Fecha
+
+relationship cmg_mes_barra_fecha_mes_dim_fecha
+	fromColumn: cmg_mes_barra.fecha_mes
+	toColumn: dim_fecha.Fecha
+
+relationship cmg_hora_barra_fecha_mes_dim_fecha
+	fromColumn: cmg_hora_barra.fecha_mes
+	toColumn: dim_fecha.Fecha
+
+relationship eventos_fecha_dim_fecha
+	fromColumn: eventos.fecha
+	toColumn: dim_fecha.Fecha
+
+relationship obras_fecha_mes_dim_fecha
+	fromColumn: obras.fecha_mes
+	toColumn: dim_fecha.Fecha
+
+relationship costo_zona_fecha_mes_dim_fecha
+	fromColumn: costo_zona.fecha_mes
+	toColumn: dim_fecha.Fecha
+
+relationship cmg_mes_barra_barra_dim_barra
+	fromColumn: cmg_mes_barra.barra
+	toColumn: dim_barra.barra
+
+relationship cmg_hora_barra_barra_dim_barra
+	fromColumn: cmg_hora_barra.barra
+	toColumn: dim_barra.barra
+

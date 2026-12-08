@@ -1,0 +1,102 @@
+/// Perfil por hora del día de las barras clave (promedio de cada mes).
+table cmg_hora_barra
+	lineageTag: 5f688009-4614-5d7b-82dc-68d87bbd724b
+
+	/// Año y mes.
+	column anio_mes
+		dataType: string
+		isHidden
+		lineageTag: 2f19daa6-c4b9-5286-9a03-c9e5cb3def47
+		summarizeBy: none
+		sourceColumn: anio_mes
+
+	/// Primer día del mes; clave hacia dim_fecha.
+	column fecha_mes
+		dataType: dateTime
+		isHidden
+		formatString: mmm yyyy
+		lineageTag: 6b700f3a-6f27-57c5-8cc8-be71fda7d939
+		summarizeBy: none
+		sourceColumn: fecha_mes
+
+	/// Hora del día (0-23).
+	column hora
+		dataType: int64
+		formatString: 0
+		lineageTag: bf632fd9-2f6b-5565-b4e3-3dc2434e1e8c
+		summarizeBy: none
+		sourceColumn: hora
+
+	/// Barra clave; clave hacia dim_barra.
+	column barra
+		dataType: string
+		isHidden
+		lineageTag: 664eabc7-9b71-597c-9c3a-2c08bf4d3843
+		summarizeBy: none
+		sourceColumn: barra
+
+	/// Costo marginal promedio.
+	column cmg_prom
+		dataType: double
+		isHidden
+		formatString: #,0.0
+		lineageTag: 66a58d07-b4ba-58e5-a8d6-39949ce35ba0
+		summarizeBy: none
+		sourceColumn: cmg_prom
+
+	/// Congestión promedio.
+	column cong_prom
+		dataType: double
+		isHidden
+		formatString: #,0.0
+		lineageTag: 7347d57f-5de6-5be9-b8f1-b3ad10ba9210
+		summarizeBy: none
+		sourceColumn: cong_prom
+
+	/// Congestión absoluta promedio.
+	column cong_abs_prom
+		dataType: double
+		isHidden
+		formatString: #,0.0
+		lineageTag: 6c2a1864-c11e-51da-bbe8-03356809dc99
+		summarizeBy: none
+		sourceColumn: cong_abs_prom
+
+	/// % de intervalos con congestión.
+	column pct_int_cong
+		dataType: double
+		isHidden
+		formatString: 0.0
+		lineageTag: ea4df6e4-9a2a-5c5d-b295-53ee8046bc1b
+		summarizeBy: none
+		sourceColumn: pct_int_cong
+
+	/// Máximo.
+	column cmg_max
+		dataType: double
+		isHidden
+		formatString: #,0.0
+		lineageTag: 4eb69db9-9229-5c70-9e92-ebd9345669f7
+		summarizeBy: none
+		sourceColumn: cmg_max
+
+	/// Intervalos.
+	column n
+		dataType: int64
+		isHidden
+		formatString: #,0
+		lineageTag: f10bd242-3b3c-528a-88eb-8a859b626cb3
+		summarizeBy: none
+		sourceColumn: n
+
+	partition cmg_hora_barra = m
+		mode: import
+		source =
+				let
+				    Origen = Csv.Document(File.Contents(RutaDatos & "pbi_cmg_hora_barra.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Encabezados = Table.PromoteHeaders(Origen, [PromoteAllScalars = true]),
+				    Columnas = Table.SelectColumns(Encabezados, {"anio_mes", "fecha_mes", "hora", "barra", "cmg_prom", "cong_prom", "cong_abs_prom", "pct_int_cong", "cmg_max", "n"}),
+				    VaciosANulo = Table.ReplaceValue(Columnas, "", null, Replacer.ReplaceValue, {"fecha_mes", "hora", "cmg_prom", "cong_prom", "cong_abs_prom", "pct_int_cong", "cmg_max", "n"}),
+				    Tipos = Table.TransformColumnTypes(VaciosANulo, {{"anio_mes", type text}, {"fecha_mes", type datetime}, {"hora", Int64.Type}, {"barra", type text}, {"cmg_prom", type number}, {"cong_prom", type number}, {"cong_abs_prom", type number}, {"pct_int_cong", type number}, {"cmg_max", type number}, {"n", Int64.Type}}, "en-US")
+				in
+				    Tipos
